@@ -1,0 +1,55 @@
+GIT & GITHUB
+
+são ferramentas muito utilizadas no dia a dia para gerenciar o código, sem que as coisas fujam do controle.
+ 
+
+GIT É DIFERENTE DE GITHUB
+
+1. GIT
+
+o que é?
+sistema de divercionamento
+
+sistema de controle de versão de arquivos.
+ele gerencia os arquivos para mostrar o histórico de modificações.
+todas essas modificações são locais !
+
+e ai entra o GITHUB
+
+2. GITHUB
+
+plataforma gratuita para armazenar seus projetos
+você consegue acessar códigos de outras pessoas
+
+AULA 6. Conceitos importantes
+
+Repositório
+
+Local onde os arquivos ficam armazenados
+
+Branch
+
+Cópias do código original - posso alterar meu código, sem interferir no código original (principal) - isso tira o risco de quebrar meu código original
+
+branchs são boas quando temos várias pessoas trabalhando no mesmo código
+
+Commit
+
+quando você junta todas as modificações e salva as modificações no git e esse salvamento é chamado de git
+
+Merge
+junção do código da sua branch com o código da main ou master
+
+Push & Pull
+Push "empurra" os commts para GitHub
+Pull "puxa" as atualizações do código
+
+git add - comando para add o que você quer no arquivo (git add . - vai add tudo ou git add e o nome do arquivo )
+git commit - ( -m e abrir aspas para descrever a modificação que você fez)
+git push - depois que você fez as modificações, vc coloca o comando git push origin main para enviar para main
+
+Clone
+Cópia repositório local
+precisa de autorização
+Fork
+Cópia repositoria remoto

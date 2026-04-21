@@ -1,0 +1,10 @@
+APIs
+
+appication program interface
+ pode ser aplicado em qualquer tipo de software
+
+interface ideal para que um sistema possa conversar com outro sistema
+
+SSL importante para utilização de APIs
+
+TOKENS

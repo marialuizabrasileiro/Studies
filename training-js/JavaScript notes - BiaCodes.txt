@@ -1,0 +1,61 @@
+JavaScript notes - BiaCodes
+
+alert("") - function to show an alert message;
+
+console.log("") - function to print message;
+
+; - at the end of the code line, to make it more organize;
+
+- how to declare a variable
+
+let - allow to change the variable's value
+const
+
+when to use let or const? 
+"Use const when you can, and use let when you have to.
+
+This means that if you can initialize a variable when you declare it, and don't need to reassign it later, make it a constant."
+
+basic example: 
+const myName = "Maria";
+const myAge = "28";
+const myCity = "Kiel";
+
+console.log(`My name is ${myName}, I am ${myAge} and I live in ${myCity}`); - Template strings (template literals) use backticks ` and ${} 
+to insert variables into a string.
+
+how to concatenation?
+example:
+const firstName = "Dev";
+const lastName = "Way";
+const fullName = firstName + " " + lastName - when you add the "+" sign, this is concatenation
+console.log(fullName) - print Dev Way
+
+- data Types : Objects
+{}
+
+Objects are like boxes that we can put various values through the proprieties {values that is inside the objects}
+
+example:
+const Sarahinfos = {
+	name: "Sarah",
+	age: "26",
+	profession: "nurse",
+	haveKids: "false",
+};
+
+console.log('Sarahinfos', Sarahinfos);
+
+if I want to delete a propriety:
+
+delete Sarahinfos.propriety you want to remove
+
+concatenation:
+
+the process of combining two or more single string.
+
+example:
+console.log('A'+'B'); will print like AB
+
+if I want to print one at a time use something like console.log('A', A);
+						     console.log('B',B);
